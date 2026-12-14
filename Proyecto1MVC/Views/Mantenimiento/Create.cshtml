@@ -1,0 +1,156 @@
+﻿@model Proyecto1MVC.Models.Mantenimiento
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+
+<h4>Mantenimiento</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Id" class="control-label"></label>
+                <input asp-for="Id" class="form-control" />
+                <span asp-validation-for="Id" class="text-danger"></span>
+            </div>
+            <!--
+            <div class="form-group">
+                <label asp-for="ClienteId" class="control-label"></label>
+                <input asp-for="ClienteId" class="form-control" />
+                <span asp-validation-for="ClienteId" class="text-danger"></span>
+            </div>
+            -->
+            <div class="form-group">
+                <label asp-for="ClienteId" class="control-label">Cliente</label>
+                <select asp-for="ClienteId" class="form-control" asp-items="ViewBag.Clientes">
+                    <option value="">Seleccione un Cliente</option>
+                </select>
+            </div>
+
+
+            <div class="form-group">
+                <label asp-for="FechaEjecutado" class="control-label"></label>
+                <input asp-for="FechaEjecutado" class="form-control" />
+                <span asp-validation-for="FechaEjecutado" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="FechaAgendado" class="control-label"></label>
+                <input asp-for="FechaAgendado" class="form-control" />
+                <span asp-validation-for="FechaAgendado" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="AreaPropiedadM2" class="control-label"></label>
+                <input asp-for="AreaPropiedadM2" class="form-control" />
+                <span asp-validation-for="AreaPropiedadM2" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="AreaCercaVivaM2" class="control-label"></label>
+                <input asp-for="AreaCercaVivaM2" class="form-control" />
+                <span asp-validation-for="AreaCercaVivaM2" class="text-danger"></span>
+            </div>
+            
+            <div class="form-group">
+                <label asp-for="Preferencia" class="control-label"></label>
+                <input asp-for="Preferencia" class="form-control" />
+                <span asp-validation-for="Preferencia" class="text-danger"></span>
+            </div>
+            
+            <!--
+            <div class="form-group">
+                <label for="PreferenciaChapia">Preferencia de chapia</label>
+                <select class="form-control" id="PreferenciaChapia" name="PreferenciaChapia">
+                    <option value="15">Quincenal</option>
+                    <option value="30">Mensual</option>
+                </select>
+
+            </div>
+            -->
+            <!--
+            <div class="form-group">
+                <label asp-for="TipoZacate" class="control-label"></label>
+                <input asp-for="TipoZacate" class="form-control" />
+                <span asp-validation-for="TipoZacate" class="text-danger"></span>
+            </div>
+            -->
+
+            <div class="form-group">
+                <label asp-for="TipoZacate" class="control-label"></label>
+                <select asp-for="TipoZacate" class="form-control">
+                    <option value="">Selecciona una opción</option>
+                    <option value=" San Agustín"> San Agustín</option>
+                    <option value="Toro">Toro</option>
+                    <option value="Dulce">Dulce</option>
+                    <option value="Otro">Otro</option>
+                </select>
+                <span asp-validation-for="TipoZacate" class="text-danger"></span>
+            </div>
+            <!--Pruebas-->
+            <div class="form-group form-check">
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="ProductoAplicado" /> @Html.DisplayNameFor(model => model.ProductoAplicado)
+                </label>
+            </div>
+            <!--Pruebas-->
+            <!--
+            <div class="form-group">
+                <label asp-for="ProductoAplicadoNombre" class="control-label"></label>
+                <input asp-for="ProductoAplicadoNombre" class="form-control" />
+                <span asp-validation-for="ProductoAplicadoNombre" class="text-danger"></span>
+            </div>
+            -->
+            <div class="form-group">
+                <label asp-for="ProductoAplicadoNombre" class="control-label"></label>
+                <select asp-for="ProductoAplicadoNombre" class="form-control">
+                    <option value="">Selecciona una opción</option>
+                    <option value="Random">random</option>
+                    <option value="Coyolillo">Coyolillo</option>
+                    <option value="Hoja Ancha">Hoja Ancha</option>
+                    <option value="Otro">Otro</option>
+                </select>
+                <span asp-validation-for="ProductoAplicadoNombre" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="CostoChapiaPorM2" class="control-label"></label>
+                <input asp-for="CostoChapiaPorM2" class="form-control" />
+                <span asp-validation-for="CostoChapiaPorM2" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="CostoAplicacionPorM2" class="control-label"></label>
+                <input asp-for="CostoAplicacionPorM2" class="form-control" />
+                <span asp-validation-for="CostoAplicacionPorM2" class="text-danger"></span>
+            </div>
+            <!--
+            <div class="form-group">
+                <label asp-for="Estado" class="control-label"></label>
+                <input asp-for="Estado" class="form-control" />
+                <span asp-validation-for="Estado" class="text-danger"></span>
+            </div>
+            -->
+            <div class="form-group">
+                <label asp-for="Estado" class="control-label"></label>
+                <select asp-for="Estado" class="form-control">
+                    <option value="">Selecciona una opción</option>
+                    <option value="En Proceso">En Proceso</option>
+                    <option value="Facturado">Facturado</option>
+                    <option value="Agendado">Agendado</option>
+                </select>
+                <span asp-validation-for="Estado" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

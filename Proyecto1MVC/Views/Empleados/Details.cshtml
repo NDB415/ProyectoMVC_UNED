@@ -1,0 +1,67 @@
+﻿@model Proyecto1MVC.Models.Empleados
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Detalles del Empleado</h1>
+
+<div class="card">
+    <div class="card-header">
+        Información del Empleado
+    </div>
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">
+                @Html.DisplayNameFor(model => model.Cedula)
+            </dt>
+            <dd class="col-sm-9">
+                @Html.DisplayFor(model => model.Cedula)
+            </dd>
+            <dt class="col-sm-3">
+                @Html.DisplayNameFor(model => model.FechaNacimiento)
+            </dt>
+            <dd class="col-sm-9">
+                @Html.DisplayFor(model => model.FechaNacimiento)
+            </dd>
+            <dt class="col-sm-3">
+                @Html.DisplayNameFor(model => model.Lateralidad)
+            </dt>
+            <dd class="col-sm-9">
+                @Html.DisplayFor(model => model.Lateralidad)
+            </dd>
+            <dt class="col-sm-3">
+                @Html.DisplayNameFor(model => model.FechaIngreso)
+            </dt>
+            <dd class="col-sm-9">
+                @Html.DisplayFor(model => model.FechaIngreso)
+            </dd>
+            <dt class="col-sm-3">
+                @Html.DisplayNameFor(model => model.SalarioPorHora)
+            </dt>
+            <dd class="col-sm-9">
+                @Html.DisplayFor(model => model.SalarioPorHora)
+            </dd>
+        </dl>
+
+        <form asp-action="Details" method="get">
+            <div class="form-group">
+                <label for="idEmpleado">Ingrese ID del Empleado:</label>
+                <input type="text" name="id" id="idEmpleado" class="form-control" placeholder="ID del empleado" required />
+            </div>
+            <button type="submit" class="btn btn-primary">Buscar</button>
+        </form>
+
+        @if (!string.IsNullOrEmpty(ViewBag.Message))
+        {
+            <div class="alert alert-danger mt-3" role="alert">
+                @ViewBag.Message
+            </div>
+        }
+
+        <div class="mt-3">
+            @Html.ActionLink("Editar", "Edit", new { id = Model?.Cedula }, new { @class = "btn btn-warning" }) 
+            <a asp-action="Index" class="btn btn-secondary">Volver a la Lista</a>
+        </div>
+    </div>
+</div>

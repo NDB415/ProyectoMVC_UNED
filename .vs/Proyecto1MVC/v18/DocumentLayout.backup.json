@@ -1,0 +1,308 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|c:\\users\\nelso\\source\\repos\\proyecto1mvc\\proyecto1mvc\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|solutionrelative:proyecto1mvc\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|c:\\users\\nelso\\source\\repos\\proyecto1mvc\\proyecto1mvc\\models\\empleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|solutionrelative:proyecto1mvc\\models\\empleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|c:\\users\\nelso\\source\\repos\\proyecto1mvc\\proyecto1mvc\\models\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|solutionrelative:proyecto1mvc\\models\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|c:\\users\\nelso\\source\\repos\\proyecto1mvc\\proyecto1mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|solutionrelative:proyecto1mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|c:\\users\\nelso\\source\\repos\\proyecto1mvc\\proyecto1mvc\\views\\empleados\\create.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|solutionrelative:proyecto1mvc\\views\\empleados\\create.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|c:\\users\\nelso\\source\\repos\\proyecto1mvc\\proyecto1mvc\\views\\clientes\\index.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|solutionrelative:proyecto1mvc\\views\\clientes\\index.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|c:\\users\\nelso\\source\\repos\\proyecto1mvc\\proyecto1mvc\\views\\clientes\\details.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|solutionrelative:proyecto1mvc\\views\\clientes\\details.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|c:\\users\\nelso\\source\\repos\\proyecto1mvc\\proyecto1mvc\\views\\clientes\\edit.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|solutionrelative:proyecto1mvc\\views\\clientes\\edit.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|c:\\users\\nelso\\source\\repos\\proyecto1mvc\\proyecto1mvc\\views\\clientes\\create.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|solutionrelative:proyecto1mvc\\views\\clientes\\create.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|c:\\users\\nelso\\source\\repos\\proyecto1mvc\\proyecto1mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|solutionrelative:proyecto1mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|c:\\users\\nelso\\source\\repos\\proyecto1mvc\\proyecto1mvc\\models\\mantenimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|solutionrelative:proyecto1mvc\\models\\mantenimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|c:\\users\\nelso\\source\\repos\\proyecto1mvc\\proyecto1mvc\\controllers\\mantenimientocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|solutionrelative:proyecto1mvc\\controllers\\mantenimientocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|c:\\users\\nelso\\source\\repos\\proyecto1mvc\\proyecto1mvc\\controllers\\maquinariainventariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|solutionrelative:proyecto1mvc\\controllers\\maquinariainventariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|c:\\users\\nelso\\source\\repos\\proyecto1mvc\\proyecto1mvc\\models\\maquinariainventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|solutionrelative:proyecto1mvc\\models\\maquinariainventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|c:\\users\\nelso\\source\\repos\\proyecto1mvc\\proyecto1mvc\\controllers\\empleadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A4574CF-B6EE-4DEC-AAD6-FD28807F3967}|Proyecto1MVC\\Proyecto1MVC.csproj|solutionrelative:proyecto1mvc\\controllers\\empleadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:18:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:19:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:20:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{809f6ff3-8092-454a-8003-6d4091f9b5bb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:17:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Views\\Empleados\\Create.cshtml",
+              "RelativeDocumentMoniker": "Proyecto1MVC\\Views\\Empleados\\Create.cshtml",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Views\\Empleados\\Create.cshtml",
+              "RelativeToolTip": "Proyecto1MVC\\Views\\Empleados\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T02:26:17.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Views\\Clientes\\Details.cshtml",
+              "RelativeDocumentMoniker": "Proyecto1MVC\\Views\\Clientes\\Details.cshtml",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Views\\Clientes\\Details.cshtml",
+              "RelativeToolTip": "Proyecto1MVC\\Views\\Clientes\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T02:26:13.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Views\\Clientes\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Proyecto1MVC\\Views\\Clientes\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Views\\Clientes\\Edit.cshtml",
+              "RelativeToolTip": "Proyecto1MVC\\Views\\Clientes\\Edit.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T02:26:10.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Views\\Clientes\\Index.cshtml",
+              "RelativeDocumentMoniker": "Proyecto1MVC\\Views\\Clientes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Views\\Clientes\\Index.cshtml",
+              "RelativeToolTip": "Proyecto1MVC\\Views\\Clientes\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T02:26:09.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Views\\Clientes\\Create.cshtml",
+              "RelativeDocumentMoniker": "Proyecto1MVC\\Views\\Clientes\\Create.cshtml",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Views\\Clientes\\Create.cshtml",
+              "RelativeToolTip": "Proyecto1MVC\\Views\\Clientes\\Create.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T02:26:04.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Program.cs",
+              "RelativeDocumentMoniker": "Proyecto1MVC\\Program.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Program.cs",
+              "RelativeToolTip": "Proyecto1MVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T02:25:05.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Clientes.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Models\\Clientes.cs",
+              "RelativeDocumentMoniker": "Proyecto1MVC\\Models\\Clientes.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Models\\Clientes.cs",
+              "RelativeToolTip": "Proyecto1MVC\\Models\\Clientes.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwD8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T02:24:54.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Empleados.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Models\\Empleados.cs",
+              "RelativeDocumentMoniker": "Proyecto1MVC\\Models\\Empleados.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Models\\Empleados.cs",
+              "RelativeToolTip": "Proyecto1MVC\\Models\\Empleados.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T02:24:54.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "Proyecto1MVC\\Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "Proyecto1MVC\\Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T02:24:54.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Mantenimiento.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Models\\Mantenimiento.cs",
+              "RelativeDocumentMoniker": "Proyecto1MVC\\Models\\Mantenimiento.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Models\\Mantenimiento.cs",
+              "RelativeToolTip": "Proyecto1MVC\\Models\\Mantenimiento.cs",
+              "ViewState": "AQIAAEEAAAAAAAAAAAAowGcAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T02:24:54.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MantenimientoController.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Controllers\\MantenimientoController.cs",
+              "RelativeDocumentMoniker": "Proyecto1MVC\\Controllers\\MantenimientoController.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Controllers\\MantenimientoController.cs",
+              "RelativeToolTip": "Proyecto1MVC\\Controllers\\MantenimientoController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAIEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T02:24:54.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Proyecto1MVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Proyecto1MVC\\Views\\Home\\Index.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T02:24:53.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MaquinariaInventarioController.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Controllers\\MaquinariaInventarioController.cs",
+              "RelativeDocumentMoniker": "Proyecto1MVC\\Controllers\\MaquinariaInventarioController.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Controllers\\MaquinariaInventarioController.cs",
+              "RelativeToolTip": "Proyecto1MVC\\Controllers\\MaquinariaInventarioController.cs",
+              "ViewState": "AQIAADIAAAAAAAAAAAAIwG4AAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T02:24:54.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MaquinariaInventario.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Models\\MaquinariaInventario.cs",
+              "RelativeDocumentMoniker": "Proyecto1MVC\\Models\\MaquinariaInventario.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Models\\MaquinariaInventario.cs",
+              "RelativeToolTip": "Proyecto1MVC\\Models\\MaquinariaInventario.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAAAzwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T02:24:54.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EmpleadosController.cs",
+              "DocumentMoniker": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Controllers\\EmpleadosController.cs",
+              "RelativeDocumentMoniker": "Proyecto1MVC\\Controllers\\EmpleadosController.cs",
+              "ToolTip": "C:\\Users\\nelso\\source\\repos\\Proyecto1MVC\\Proyecto1MVC\\Controllers\\EmpleadosController.cs",
+              "RelativeToolTip": "Proyecto1MVC\\Controllers\\EmpleadosController.cs",
+              "ViewState": "AQIAAHEAAAAAAAAAAAAuwHwAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T02:24:54.43Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
